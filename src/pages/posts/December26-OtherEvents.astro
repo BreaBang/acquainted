@@ -1,0 +1,121 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro"
+import ContactCTA from "../../components/ContactCTA.astro"
+import Hero from "../../components/Hero.astro"
+---
+<BaseLayout title="November Events | Side Quests Colorado" description="December 2026 Events">
+	<div class="stack gap-20">
+		<main class="wrapper about">
+			<Hero
+				title="December 2026 Events"
+				tagline="Check out the cool events you can go to in December."
+			>
+				<img
+					width="1553"
+					height="873"
+					src="/assets/novembercrafts.png"
+					alt="A bike and daisies."
+				/>
+    </Hero>
+	<section>
+		<h2 class="section-title">More Stuff to do</h2>
+						<p class="space-p">Double check all information with the event host/organizer. Remember to check each group or events particpation criteria or RSVP method before going. Some groups are only open to individuals who identify a certain way. Some require RSVPs. Some require tickets. Respect their participation rules. We are not endorsing or affiliated with any of these events or organizaers. Use third-party links and attend events at your own risk.</p>
+			<div class="content">
+				<h3>Dec 9: Boulder Community Knitting</h3>
+				<p><b>Time: </b>3 PM - 4:30 PM</p>
+				<p><b>Location:</b>Meadows Library 4800 Baseline Road, Boulder, CO, 80303</p>
+				<p>We are a group of happy knitters dedicated to helping Boulder County's children in need. We work with local charities - primarily Clinica, EFAA and Sister Carmen Center. We meet once a month and share a free pattern. You supply the yarn and needles. You can check bouldercommunityknitting.com for updated information on meetings and projects. We are always eager to have new members; come and join in the fun!</p>
+				<p>Learn more on the <a href="https://boulderlibrary.libnet.info/event/17461384?embedded=1&parent_origin=https%3A%2F%2Fcalendar.boulderlibrary.org&embed_source=create-classic-attend-event-details#branch" target="_blank">Library Event Page</a></p>
+			</div>
+				<div class="content">
+				<h3>Dec 13: Beyond Academia Free Skool "Second Sunday" Poetry Class</h3>
+				<p><b>Time: </b>2 PM - 4:45 PM</p>
+				<p><b>Location:</b>Gunbarrel Library 6500 Lookout Road, Boulder, CO, 80301</p>
+				<p>Each class includes a mix of discussion questions, writing prompts, and experiential exercises. Every month features a different teacher with a unique lesson plan aligned with BAFS' Curriculum Tracks - Poetic Constructs (poetic forms and techniques) Ontological Engineering (developing one?s own poetic style) Esoteric Practice (mindfulness and contemplative arts) Echo Poetics (environmental and socially informed poetry) Bard Live (performance). In our socratic seminar style classes, poetry is the tool through which we dive into deeper learning inquiries on the relationship between art, language, performance, and cultural movements.</p>
+				<p>Learn more on the <a href="https://calendar.boulderlibrary.org/event/17460332" target="_blank">Boulder Library Event Page</a></p>
+			</div>
+				<div class="content">
+				<h3>Dec 15: Blind Date with a Book: White Elephant Exchange</h3>
+				<p><b>Time: </b>2 PM - 3 PM</p>
+				<p><b>Location:</b>Meadows Library 4800 Baseline Road, Boulder, CO, 80303</p>
+				<p>Bring a gently used book you loved this year, wrap it up at home or at the event, we'll include supplies and cards to write a few clues about why you recommend it without giving away the book. Then choose a mystery book from the exchange and join in a fun White Elephant-style swap. Discover a new favorite read, share recommendations, and connect with fellow book lovers during the season of giving, and taking!</p>
+				<p>Register for the event: <a href="https://calendar.boulderlibrary.org/event/17529163" target="_blank">Library Event Page</a></p>
+			</div>
+	</section>
+	<section>
+				<h2 class="section-title">Disclaimers</h2>
+					<div class="content">
+						<p>
+							Colorado Side Quests does not endorse any of the events, organizations and individuals listed on this page or on our site. The information provided is information only. Attend any event at your own risk. Neither Colorado Side Quests, nor it's contributors are not responsible for your health, safety or wellbeing and will not be held responsible for any real or percieved injuries you face after attending any of the events listed on our site or by using any third-party links on our site. We cannot control you or any third-party individual or organization or their website. Use the Colorado Side Quests website or Instagram at your own risk.
+						</p>
+					</div>
+			</section>
+      </main>
+
+		<ContactCTA />
+	</div>
+</BaseLayout>
+
+<style>
+	.space-p{
+		padding-bottom: 1rem;
+	}
+	h3 {
+		font-size: 1.25rem;
+	}
+	.about {
+		display: flex;
+		flex-direction: column;
+		gap: 3.5rem;
+	}
+
+	img {
+		margin-top: 1.5rem;
+		border-radius: 1.5rem;
+		box-shadow: var(--shadow-md);
+	}
+
+	section {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		color: var(--gray-200);
+	}
+
+	.section-title {
+		grid-column-start: 1;
+		font-size: var(--text-xl);
+		color: var(--gray-0);
+	}
+
+	.content {
+		grid-column: 2 / 4;
+	}
+
+	.content :global(a) {
+		text-decoration: 1px solid underline transparent;
+		text-underline-offset: 0.25em;
+		transition: text-decoration-color var(--theme-transition);
+	}
+
+	.content :global(a:hover),
+	.content :global(a:focus) {
+		text-decoration-color: currentColor;
+	}
+
+	@media (min-width: 50em) {
+		.about {
+			display: grid;
+			grid-template-columns: 1fr 60% 1fr;
+		}
+
+		.about > :global(:first-child) {
+			grid-column-start: 2;
+		}
+
+		section {
+			display: contents;
+			font-size: var(--text-lg);
+		}
+	}
+</style>
